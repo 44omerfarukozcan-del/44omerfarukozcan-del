@@ -16,7 +16,6 @@ Samsun'da yaşayan, **Yazılım ** öğrencisi ve **Backend Geliştirici** aday�
 
 | # | Proje Adı | Açıklama |
 |---|---|---|
-| 01 | ❤️ **Sevgili Web** | Özel bir Sevgililer Günü hediye sitesi projesi. |
 | 02 | 📱 **iPhone 7 Teardown** | Donanım parçalarını sanata dönüştüren çerçeveleme çalışması. |
 | 03 | 🦅 **Beşiktaş Fan Portalı** | Siyah-Beyaz sevdayı dijitale taşıyan taraftar arayüzü. |
 | 04 | 💻 **Excalibur G915 Raporu** | Donanım performans ve optimizasyon çalışmaları. |
