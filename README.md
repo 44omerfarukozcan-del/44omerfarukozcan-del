@@ -29,5 +29,5 @@ Samsun Üniversitesi öğrencisiyim. Ağırlıklı olarak backend, web ve mobil 
 
 ### İletişim
 
-- Web: [omerfarukozcan.com.tr](https://44omerfarukozcan-del.github.io/omerfarukozcan.com.tr/)
+
 - Instagram: [@_omerozcn_](https://instagram.com/_omerozcn_)
