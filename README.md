@@ -12,8 +12,8 @@ Samsun Üniversitesi öğrencisiyim. Ağırlıklı olarak backend, web ve mobil 
   Kurumsal geri bildirim toplama, sınıflandırma ve duygu analizi platformu. Docker ile Ubuntu sunucu üzerinde yayına alındı.  
   `Python` · `Django` · `Docker` · `Linux (Ubuntu VPS)`
 
-- **[Kampüs Evim](https://github.com/44omerfarukozcan-del/Kampus-evim)**  
-  Üniversite öğrencilerine yönelik barınma ve ilan platformu (web backend ve iOS istemci).  
+- **[Kampüs Evim](https://github.com/44omerfarukozcan-del/Kampus-evim)** — [kampüsevim.com](https://xn--kampsevim-t9a.com)  
+  Üniversite öğrencilerine (`.edu.tr`) yönelik barınma ve ilan platformu (web backend ve iOS istemci).  
   `Python` · `Django` · `AWS` · `iOS`
 
 - **[Kitap Yönetimi](https://github.com/44omerfarukozcan-del/Kitap-Y-netimi)**  
