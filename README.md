@@ -16,9 +16,9 @@ Samsun Üniversitesi öğrencisiyim. Ağırlıklı olarak backend, web ve mobil 
   Üniversite öğrencilerine (`.edu.tr`) yönelik barınma ve ilan platformu (web backend ve iOS istemci).  
   `Python` · `Django` · `AWS` · `iOS`
 
-- **[Kitap Yönetimi](https://github.com/44omerfarukozcan-del/Kitap-Y-netimi)**  
-  Kütüphane ve kitap takip uygulaması.  
-  `C#` · `.NET`
+- **[Dil Evreni](https://github.com/44omerfarukozcan-del/dilevreni.com)** — [dilevreni.com](https://dilevreni.com/)  
+  Türkçe dil bilgisi rehberi, sözlük arama ve çevrim içi kütüphane web uygulaması.  
+  `HTML` · `CSS` · `JavaScript` · `GitHub Pages`
 
 ### Kullandığım Teknolojiler
 
@@ -30,5 +30,4 @@ Samsun Üniversitesi öğrencisiyim. Ağırlıklı olarak backend, web ve mobil 
 ### İletişim
 
 - Web: [omerfarukozcan.com.tr](https://44omerfarukozcan-del.github.io/omerfarukozcan.com.tr/)
-- GitHub: [44omerfarukozcan-del](https://github.com/44omerfarukozcan-del)
 - Instagram: [@_omerozcn_](https://instagram.com/_omerozcn_)
