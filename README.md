@@ -1,55 +1,34 @@
-# Selam, Ben Ömer Faruk Özcan! 👋
+## Ömer Faruk Özcan
 
-Samsun'da yaşayan, **Yazılım ** öğrencisi ve **Backend Geliştirici** adayıyım. Kod yazmayı, sistem mimarilerini kurgulamayı ve donanımı sanata dönüştürmeyi seviyorum.
+Samsun Üniversitesi öğrencisiyim. Ağırlıklı olarak backend, web ve mobil uygulama geliştirme üzerine çalışıyorum; gerçek problemlere yönelik uçtan uca yayına alınmış projeler üretiyorum.
 
----
+### Öne Çıkan Projeler
 
-### 🚀 2026-2027 Vizyonu & Hedefler
-- 🎓 **Eğitim:** Yazılım  (2. Sınıf)
-- 🦅 **Tutku:** Beşiktaş JK & Teknoloji
-- 💻 **Setup:** Casper Excalibur G915
+- **[Kadro Baykuşu](https://github.com/44omerfarukozcan-del/kadro-baykusu)** — [kadrobaykusu.com](https://kadrobaykusu.com)  
+  KPSS ve kamu personel alımlarını Resmî Gazete ve SBB kaynaklarından takip eden, ilan PDF’lerindeki şartları ayrıştırıp aday profiliyle eşleştiren web ve mobil uygulama.  
+  `TypeScript` · `React Native (Expo)` · `Node.js` · `Express` · `PostgreSQL` · `SQLite`
 
----
+- **[Kurum Sesi](https://github.com/44omerfarukozcan-del/Duygu-Analizi-Projesi)** — [kurumsesi.com](https://kurumsesi.com)  
+  Kurumsal geri bildirim toplama, sınıflandırma ve duygu analizi platformu. Docker ile Ubuntu sunucu üzerinde yayına alındı.  
+  `Python` · `Django` · `Docker` · `Linux (Ubuntu VPS)`
 
-### 📂 Proje Havuzum (29 Dev Fikir)
-Şu an geliştirdiğim veya üzerinde çalıştığım projeler ve ilgi alanlarım:
+- **[Kampüs Evim](https://github.com/44omerfarukozcan-del/Kampus-evim)**  
+  Üniversite öğrencilerine yönelik barınma ve ilan platformu (web backend ve iOS istemci).  
+  `Python` · `Django` · `AWS` · `iOS`
 
-| # | Proje Adı | Açıklama |
-|---|---|---|
-| 02 | 📱 **iPhone 7 Teardown** | Donanım parçalarını sanata dönüştüren çerçeveleme çalışması. |
-| 03 | 🦅 **Beşiktaş Fan Portalı** | Siyah-Beyaz sevdayı dijitale taşıyan taraftar arayüzü. |
-| 04 | 💻 **Excalibur G915 Raporu** | Donanım performans ve optimizasyon çalışmaları. |
-| 05 | 🌊 **Samsun Teknoloji Rehberi** | Yerel yazılım toplulukları ve öğrenci noktaları haritası. |
-| 06 | 🐍 **Python Backend API** | Flask ile kurgulanmış güvenli veri yönetim sistemleri. |
-| 07 | 🗄️ **SQL Database Design** | Normalize edilmiş öğrenci yönetim veri tabanı mimarisi. |
-| 08| 📝 **Markdown Not Alıcı** | Teknik ders notlarını dijital arşive dönüştüren araç. |
-| 9 | 📈 **DGS Net Takipçisi** | Matematik ve sayısal mantık gelişimini izleyen grafikler. |
-| 10| ⚡ **Flask Portfolio v1** | Şu an incelediğiniz bu portfolyo yapısının temelleri. |
-| 11 | 🛠️ **Hardware Review** | Donanım parçaları üzerine teknik inceleme makaleleri. |
-| 12 | 📂 **Git Workflow Pro** | Verimli kod yönetimi için kullanılan branch stratejileri. |
-| 13 | ⏰ **Pomodoro Focus** | Ders çalışma verimliliğini artıran Python tabanlı araç. |
-| 14 | 🖼️ **Teardown Planner** | Parçalanmış cihazlar için dijital tasarım taslakları. |
-| 15 | 🔒 **Python Cryptography** | Veri şifreleme ve güvenli saklama üzerine yerel denemeler. |
-| 16 | ☁️ **Cloud Deployment** | Linux sunucu yönetimi ve site yayınlama süreçleri. |
-| 17 | 📱 **Responsive Design** | Her ekrana uyumlu CSS kütüphanesi geliştirme. |
-| 18| 🤖 **AI Chatbot Lab** | Basit yapay zeka ve Python bot denemeleri. |
-| 19 | 📅 **Student Calendar** | Akademik takvim ve sınav programı düzenleyici. |
-| 20 | 🎮 **Snake Game (Python)** | Pygame kütüphanesi ile geliştirilmiş klasik yılan oyunu. |
-| 21 | 🏗️ **MVC Architecture** | Projelerimde kullandığım katmanlı mimari yapısı. |
-| 22 | 🔍 **SEO & Web Perf** | Web sitelerinde arama optimizasyonu çalışmaları. |
-| 23 | 🛒 **E-Commerce Proto** | Ürün listeleme ve sepet mantığı üzerine backend yapısı. |
-| 24 | 🎨 **CSS Animation Lib** | Akıcı web geçişleri için hazırladığım animasyonlar. |
-| 25 | 📧 **Automated Mailer** | Python smtplib ile hazırlanan form yanıtlayıcı. |
-| 26 | ⚖️ **Algorithm Complexity** | Big O analizi ve teknik problem çözme yaklaşımları. |
-| 27 | 🏁 **Kartal Maç Botu** | Beşiktaş maç takvimini ve skorlarını çeken araç. |
-| 28| 📐 **Logical Math Notes** | Sayısal mantık problemleri için çözümlü Python örnekleri. |
-| 29 | 🚀 **Vision | Mühendislik mezuniyeti sonrası profesyonel kariyer planı. |
+- **[Kitap Yönetimi](https://github.com/44omerfarukozcan-del/Kitap-Y-netimi)**  
+  Kütüphane ve kitap takip uygulaması.  
+  `C#` · `.NET`
 
----
+### Kullandığım Teknolojiler
 
-### 🛠️ Yetkinlikler & Araçlar
-- **Diller:** Python (Flask), SQL, HTML, CSS
-- **Araçlar:** VS Code, Git, GitHub
-- **Donanım Bilgisi:** PC & Mobil Cihaz Mimarisi
+- **Diller:** TypeScript, JavaScript, Python, C#, SQL
+- **Backend & Veri:** Node.js (Express), Django, PostgreSQL, SQLite
+- **Mobil & Web:** React Native (Expo), HTML, CSS
+- **Dağıtım & Araçlar:** Docker, Linux, Git, GitHub, Render, AWS
 
-📫 **Bana Ulaşın:** [Instagram](https://instagram.com/_omerozcn_) | [GitHub](https://github.com/44omerfarukozcan-del)
+### İletişim
+
+- Web: [omerfarukozcan.com.tr](https://44omerfarukozcan-del.github.io/omerfarukozcan.com.tr/)
+- GitHub: [44omerfarukozcan-del](https://github.com/44omerfarukozcan-del)
+- Instagram: [@_omerozcn_](https://instagram.com/_omerozcn_)
